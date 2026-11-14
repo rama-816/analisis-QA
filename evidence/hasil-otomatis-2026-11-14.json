@@ -1,0 +1,33 @@
+{
+  "keterangan": "Keluaran window.__QA_RESULT__ dari tests/automated/saintp-suite.js, dijalankan di browser terhadap https://www.saintpjkt.com pada 14 Nov 2026 12:18 WIB.",
+  "ringkas": { "waktu": "2026-11-14T05:18:41.233Z", "total": 26, "lulus": 20, "gagal_defect": 6, "gagal_lain": 0 },
+  "results": [
+    { "id": "AT-01", "teknik": "EP valid", "status": "LULUS", "aktual": "200, \"Saintp Official Website | SAINTP JAKARTA\", 801 ms" },
+    { "id": "AT-02", "teknik": "EP valid", "status": "LULUS", "aktual": "12 tautan produk" },
+    { "id": "AT-03", "teknik": "EP valid", "status": "LULUS", "aktual": "6 hasil, semua relevan" },
+    { "id": "AT-04", "teknik": "EP tidak cocok", "status": "LULUS", "aktual": "0 hasil" },
+    { "id": "AT-05", "teknik": "EP huruf besar/kecil", "status": "LULUS", "aktual": "identik" },
+    { "id": "AT-06.1", "teknik": "BVA panjang", "status": "LULUS", "aktual": "status 200, 348 ms" },
+    { "id": "AT-06.100", "teknik": "BVA panjang", "status": "LULUS", "aktual": "status 200, 578 ms" },
+    { "id": "AT-06.255", "teknik": "BVA panjang", "status": "LULUS", "aktual": "status 200, 394 ms" },
+    { "id": "AT-06.1000", "teknik": "BVA panjang", "status": "LULUS", "aktual": "status 200, 560 ms" },
+    { "id": "AT-07", "teknik": "EP karakter khusus", "status": "LULUS", "aktual": "status 200, payload ter-encode/tidak dipantulkan" },
+    { "id": "AT-08", "teknik": "EP valid", "status": "LULUS", "aktual": "6 produk, kategori konsisten" },
+    { "id": "AT-09", "teknik": "EP invalid", "status": "LULUS", "aktual": "status 404" },
+    { "id": "AT-10", "teknik": "EP invalid", "status": "GAGAL (defect INC-09)", "aktual": "status 200 (halaman hanya menampilkan \"Produk tidak ditemukan\" lewat JavaScript)" },
+    { "id": "AT-11", "teknik": "EP valid", "status": "LULUS", "aktual": "lengkap" },
+    { "id": "AT-13", "teknik": "Grey-box", "status": "GAGAL (defect INC-03)", "aktual": "HSTS: max-age=86400" },
+    { "id": "AT-14", "teknik": "Grey-box", "status": "GAGAL (defect INC-04)", "aktual": "CSP: object-src 'none'; base-uri 'self'; XFO: tidak ada" },
+    { "id": "AT-15", "teknik": "Grey-box", "status": "LULUS", "aktual": "nosniff" },
+    { "id": "AT-16", "teknik": "Grey-box", "status": "LULUS", "aktual": "strict-origin-when-cross-origin | camera=(), microphone=(), geolocation=()" },
+    { "id": "AT-17", "teknik": "Grey-box", "status": "GAGAL (defect INC-05)", "aktual": "X-Powered-By: Nuxt" },
+    { "id": "AT-18", "teknik": "Statik", "status": "LULUS", "aktual": "id" },
+    { "id": "AT-19", "teknik": "Statik", "status": "LULUS", "aktual": "Jakarta's Finest, Shipping Worldwide." },
+    { "id": "AT-20", "teknik": "Statik", "status": "GAGAL (defect INC-07)", "aktual": "0 h1" },
+    { "id": "AT-21", "teknik": "Statik", "status": "GAGAL (defect INC-07)", "aktual": "4/11 gambar tanpa alt" },
+    { "id": "AT-22", "teknik": "EP valid", "status": "LULUS", "aktual": "status 200" },
+    { "id": "AT-23", "teknik": "EP valid", "status": "LULUS", "aktual": "status 200" },
+    { "id": "AT-24", "teknik": "Performa", "status": "LULUS", "aktual": "p50 333 ms, p95 1173 ms" }
+  ],
+  "run_sebelumnya": "Run eksploratif pertama (05:13 UTC) memakai 1 sampel per halaman: maks 2156 ms; pengukuran 15 sampel terpisah: p50 517 ms, maks 2613 ms (request pertama /categories/30640/outerwear). Lihat docs/05 OBS-02."
+}
