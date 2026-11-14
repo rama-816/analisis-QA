@@ -1,4 +1,4 @@
-# Pengujian & QA Website SaintP Jakarta (saintpjkt.com)
+# Pengujian & QA Website SaintP Jakarta (saintpjkt.com) Metode Black Box Testing Berdasarkan Standar ISO/IEC 25010:2023
 
 Laporan pengujian perangkat lunak terhadap **https://www.saintpjkt.com**, toko online brand pakaian SAINTP JAKARTA (platform Plugo, front-end Nuxt). Pengujian mencakup uji **manual** (black-box, grey-box, white-box terbatas kode klien) dan **otomatis** (suite keyword-driven di browser). Acuannya adalah standar ISO/IEC/IEEE terbitan 2022–2026 dan jurnal SINTA 1–3.
 
