@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| Disusun oleh | *(Nama — NIM)* |
-| Mata kuliah | *(Nama mata kuliah)* |
-| Dosen pengampu | *(Nama dosen)* |
-| Program studi / kampus | *(Prodi, Universitas)* |
+| Disusun oleh | *(Rama Achmad Fadillah — 231011402168)* |
+| Mata kuliah | *Testing QA & Perangkat Lunak* |
+| Dosen pengampu | *Asep Erlan Maulana S.KOM., M.KOM* |
+| Program studi / kampus | *(Teknik Informatika, Universitas Pamulang)* |
 | Tanggal pengujian | 14 November 2026, 12:05–12:20 WIB |
 | Versi laporan | 1.0 |
 
