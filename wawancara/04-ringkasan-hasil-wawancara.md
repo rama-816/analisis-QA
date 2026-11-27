@@ -5,7 +5,7 @@
 ## Profil narasumber
 | Kode | Jabatan | Pengalaman | Industri | Media |
 |---|---|---|---|---|
-| A | | | | |
+| A |QA Enginer | 6 tahun | kesehatan&kebugaran | |
 
 ## Temuan utama
 | Tema | Pernyataan kunci narasumber | Kaitan dengan pengujian SaintP (docs/…) | Tindak lanjut |
