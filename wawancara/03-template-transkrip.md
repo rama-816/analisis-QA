@@ -3,7 +3,7 @@
 | Atribut | Isi |
 |---|---|
 | Nama / samaran | Agus Budiman |
-| Jabatan & perusahaan |QA Engineer|
+| Jabatan & perusahaan |QA Engineer FIT HUB|
 | Pengalaman QA | 6 tahun |
 | Tanggal & waktu | 18 November 2026. 20.00 WIB |
 | Media | ✓ Zoom ☐ Google Meet ☐ Tatap muka (lokasi: ____ ) |
