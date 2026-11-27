@@ -8,7 +8,7 @@
 | Tanggal & waktu | 18 November 2026. 20.00 WIB |
 | Media | ✓ Zoom ☐ Google Meet ☐ Tatap muka (lokasi: ____ ) |
 | Durasi | 60 menit |
-| Rekaman | ✓ Ya (disimpan di: Gdrive | link: https://drive.google.com/drive/folders/1Np9kPalX-z78VXZB8Q6Xi700EnWdnilD?usp=sharing ) ☐ Tidak |
+| Rekaman | ✓ Ya (disimpan di: Gdrive link: https://drive.google.com/drive/folders/1Np9kPalX-z78VXZB8Q6Xi700EnWdnilD?usp=sharing ) ☐ Tidak |
 | Persetujuan | ☐ Ditandatangani (lampiran: `bukti/consent-A.pdf`) |
 
 > Tulis jawaban **apa adanya** (verbatim atau parafrase setia). Tandai bagian yang tidak jelas dengan `[tidak terdengar]`.
