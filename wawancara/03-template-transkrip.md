@@ -2,20 +2,20 @@
 
 | Atribut | Isi |
 |---|---|
-| Nama / samaran | |
+| Nama / samaran | Agus Budiman |
 | Jabatan & perusahaan | |
-| Pengalaman QA | ___ tahun |
-| Tanggal & waktu | |
+| Pengalaman QA | 6 tahun |
+| Tanggal & waktu | 18 November 2026. 20.00 WIB |
 | Media | ☐ Zoom ☐ Google Meet ☐ Tatap muka (lokasi: ____ ) |
-| Durasi | ___ menit |
-| Rekaman | ☐ Ya (disimpan di: ____ ) ☐ Tidak |
+| Durasi | 60 menit |
+| Rekaman | ☐ Ya (disimpan di: Gdrive | link: https://drive.google.com/drive/folders/1Np9kPalX-z78VXZB8Q6Xi700EnWdnilD?usp=sharing ) ☐ Tidak |
 | Persetujuan | ☐ Ditandatangani (lampiran: `bukti/consent-A.pdf`) |
 
 > Tulis jawaban **apa adanya** (verbatim atau parafrase setia). Tandai bagian yang tidak jelas dengan `[tidak terdengar]`.
 
 | No | Pertanyaan | Jawaban narasumber |
 |---|---|---|
-| 1 | Sudah berapa lama bekerja di bidang QA/testing? | |
+| 1 | Sudah berapa lama bekerja di bidang QA/testing? | 6 tahun, mulai dari tahun 2019. Sebelumnya pernah bekerja di Traveloka, Pegipegi, software house, dan IT consultant. |
 | 2 | Peran & tanggung jawab saat ini? | |
 | 3 | Alur pengujian di tim? | |
 | 4 | Standar yang dirujuk (29119/25010/IEEE/ISTQB)? | |
