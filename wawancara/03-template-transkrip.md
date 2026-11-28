@@ -1,4 +1,4 @@
-# Transkrip Wawancara — Narasumber [A]
+# Transkrip Wawancara — Narasumber Agus Budiman (Linkedin)
 
 | Atribut | Isi |
 |---|---|
