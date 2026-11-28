@@ -40,11 +40,10 @@ qa-saintp/
 ## Menjalankan uji otomatis
 Buka https://www.saintpjkt.com/products → F12 → Console → tempel isi `tests/automated/saintp-suite.js` → Enter. Detailnya di `docs/06`.
 
-## Yang masih harus dikerjakan mahasiswa
-1. **Wawancara QA ≥ 3 tahun pengalaman** (online/offline). Isi `wawancara/03-…` dan `04-…`, dan jangan mengarang jawaban.
+## Yang masih harus dikerjakan kita
+1. **Wawancara QA ≥ 3 tahun pengalaman** (online/offline). Isi `wawancara/03-…` dan `04-…`, dan jangan mengarang jawaban. (Done)
 2. **Ulangi uji manual** di `docs/05` sendiri, lalu isi kolom *Dieksekusi oleh / Tanggal*. Ulangi juga MT-BB-01 (pop-up negara).
-3. (Opsional, sangat disarankan) **Minta izin tertulis ke SaintP** bila ingin menguji checkout/login/API (TC-BB-15, TC-GB-08).
-4. Isi nama/NIM di `docs/03` §3.1.
+3. Isi nama/NIM di `docs/03`
 
 ## Lisensi
 Dokumen: CC BY 4.0. Kode uji: MIT. Merek & konten situs milik SAINTP JAKARTA; screenshot dipakai terbatas untuk tujuan pendidikan.
