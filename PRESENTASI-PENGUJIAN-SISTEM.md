@@ -244,7 +244,6 @@ Stok tersisa **1** → klik **"+"**
 ---
 
 ## Wawancara Praktisi QA
-*(Isi setelah wawancara nyata — narasumber ≥ 3 tahun pengalaman)*
 
 - Narasumber: Agus Budiman (QA Enginer, 6 tahun)
 - Validasi metode: Expert Judgment
