@@ -246,9 +246,9 @@ Stok tersisa **1** → klik **"+"**
 ## Wawancara Praktisi QA
 *(Isi setelah wawancara nyata — narasumber ≥ 3 tahun pengalaman)*
 
-- Narasumber: ________ (jabatan, ___ tahun)
-- Validasi metode: ________
-- Kritik/saran: ________
+- Narasumber: Agus Budiman (QA Enginer, 6 tahun)
+- Validasi metode: Expert Judgment
+- Kritik/saran: keritiknya, Pengujian sudah cukup baik, tetapi ruang lingkup belum jelas, dokumentasi bug belum lengkap, dan struktur otomasi masih perlu dikembangkan. Penilaian severity juga perlu mempertimbangkan dampak terhadap pengguna. Sarannya, Perjelas scope dan out of scope, lengkapi bug report, serta prioritaskan otomasi pada fitur kritis dan pengujian berulang. Perkuat fundamental QA melalui praktik langsung dan biasakan melihat aplikasi dari sudut pandang pengguna.
 
 ---
 
